@@ -1,0 +1,2 @@
+[36m13:44:15.151 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/logout[0m
+[36m13:44:15.210 [D] api_test _request:47[0m    <- 303 [0m

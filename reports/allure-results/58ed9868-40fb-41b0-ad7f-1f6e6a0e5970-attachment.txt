@@ -1,0 +1,7 @@
+[36m13:44:14.689 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/register[0m
+[36m13:44:14.736 [D] api_test _request:47[0m    <- 400 {"detail":"用户名已存在"}[0m
+[36m13:44:14.736 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/login[0m
+[36m13:44:15.086 [D] api_test _request:47[0m    <- 303 [0m
+[32m13:44:15.086 [I] api_test login:22[0m  用户 autotest_user 登录成功[0m
+[36m13:44:15.088 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/logout[0m
+[36m13:44:15.144 [D] api_test _request:47[0m    <- 303 [0m

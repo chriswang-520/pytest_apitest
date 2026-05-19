@@ -1,0 +1,2 @@
+[36m13:44:32.666 [D] api_test _request:38[0m  DELETE http://101.37.215.97:8000/api/conversation/00000000-0000-0000-0000-000000000000[0m
+[36m13:44:32.736 [D] api_test _request:47[0m    <- 401 {"error":"未登录"}[0m

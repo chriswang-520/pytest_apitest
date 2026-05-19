@@ -1,0 +1,4 @@
+[36m13:45:05.118 [D] api_test _request:38[0m  PUT http://101.37.215.97:8000/api/knowledge-bases/00000000-0000-0000-0000-000000000000[0m
+[36m13:45:05.177 [D] api_test _request:47[0m    <- 422 {"detail":[{"type":"missing","loc":["body","description"],"msg":"Field required","input":{"name":"不会生效"}}]}[0m
+[36m13:45:07.193 [D] api_test _request:38[0m  PUT http://101.37.215.97:8000/api/knowledge-bases/00000000-0000-0000-0000-000000000000[0m
+[36m13:45:07.239 [D] api_test _request:47[0m    <- 422 {"detail":[{"type":"missing","loc":["body","description"],"msg":"Field required","input":{"name":"不会生效"}}]}[0m

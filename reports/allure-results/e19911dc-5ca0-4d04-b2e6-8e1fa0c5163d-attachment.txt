@@ -1,0 +1,4 @@
+[36m13:44:34.828 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/api/conversation/new[0m
+[36m13:44:34.899 [D] api_test _request:47[0m    <- 401 {"error":"未登录"}[0m
+[36m13:44:36.918 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/api/conversation/new[0m
+[36m13:44:36.964 [D] api_test _request:47[0m    <- 401 {"error":"未登录"}[0m

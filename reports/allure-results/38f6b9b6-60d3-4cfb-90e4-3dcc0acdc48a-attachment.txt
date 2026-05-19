@@ -1,0 +1,4 @@
+[35mDEBUG   [0m api_test:client.py:38 DELETE http://101.37.215.97:8000/api/conversation/00000000-0000-0000-0000-000000000000
+[35mDEBUG   [0m api_test:client.py:47   <- 401 {"error":"未登录"}
+[35mDEBUG   [0m api_test:client.py:38 DELETE http://101.37.215.97:8000/api/conversation/00000000-0000-0000-0000-000000000000
+[35mDEBUG   [0m api_test:client.py:47   <- 401 {"error":"未登录"}

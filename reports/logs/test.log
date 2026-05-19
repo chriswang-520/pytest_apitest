@@ -1,0 +1,238 @@
+2026-05-19 13:42:42,536 [DEBUG] api_test - POST http://127.0.0.1:8000/register
+2026-05-19 13:42:44,584 [ERROR] api_test - 请求异常: POST http://127.0.0.1:8000/register - HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /register (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。"))
+2026-05-19 13:42:46,905 [DEBUG] api_test - POST http://127.0.0.1:8000/register
+2026-05-19 13:42:48,943 [ERROR] api_test - 请求异常: POST http://127.0.0.1:8000/register - HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /register (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。"))
+2026-05-19 13:42:49,055 [DEBUG] api_test - POST http://127.0.0.1:8000/register
+2026-05-19 13:42:51,074 [ERROR] api_test - 请求异常: POST http://127.0.0.1:8000/register - HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /register (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。"))
+2026-05-19 13:42:53,187 [DEBUG] api_test - POST http://127.0.0.1:8000/register
+2026-05-19 13:42:55,212 [ERROR] api_test - 请求异常: POST http://127.0.0.1:8000/register - HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /register (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。"))
+2026-05-19 13:42:55,330 [DEBUG] api_test - POST http://127.0.0.1:8000/register
+2026-05-19 13:42:57,365 [ERROR] api_test - 请求异常: POST http://127.0.0.1:8000/register - HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /register (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。"))
+2026-05-19 13:42:59,473 [DEBUG] api_test - POST http://127.0.0.1:8000/register
+2026-05-19 13:43:01,501 [ERROR] api_test - 请求异常: POST http://127.0.0.1:8000/register - HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /register (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。"))
+2026-05-19 13:43:01,624 [DEBUG] api_test - POST http://127.0.0.1:8000/register
+2026-05-19 13:43:03,667 [ERROR] api_test - 请求异常: POST http://127.0.0.1:8000/register - HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /register (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。"))
+2026-05-19 13:43:05,777 [DEBUG] api_test - POST http://127.0.0.1:8000/register
+2026-05-19 13:43:07,807 [ERROR] api_test - 请求异常: POST http://127.0.0.1:8000/register - HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /register (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。"))
+2026-05-19 13:43:07,931 [DEBUG] api_test - POST http://127.0.0.1:8000/login
+2026-05-19 13:44:10,126 [DEBUG] api_test - POST http://101.37.215.97:8000/register
+2026-05-19 13:44:10,511 [DEBUG] api_test -   <- 303 
+2026-05-19 13:44:10,521 [DEBUG] api_test - POST http://101.37.215.97:8000/register
+2026-05-19 13:44:10,857 [DEBUG] api_test -   <- 303 
+2026-05-19 13:44:10,857 [DEBUG] api_test - POST http://101.37.215.97:8000/register
+2026-05-19 13:44:10,950 [DEBUG] api_test -   <- 400 {"detail":"用户名已存在"}
+2026-05-19 13:44:10,955 [DEBUG] api_test - POST http://101.37.215.97:8000/register
+2026-05-19 13:44:11,310 [DEBUG] api_test -   <- 303 
+2026-05-19 13:44:13,509 [DEBUG] api_test - POST http://101.37.215.97:8000/register
+2026-05-19 13:44:13,845 [DEBUG] api_test -   <- 303 
+2026-05-19 13:44:13,859 [DEBUG] api_test - POST http://101.37.215.97:8000/register
+2026-05-19 13:44:13,930 [DEBUG] api_test -   <- 400 {"detail":"用户名已存在"}
+2026-05-19 13:44:13,930 [DEBUG] api_test - POST http://101.37.215.97:8000/login
+2026-05-19 13:44:14,275 [DEBUG] api_test -   <- 303 
+2026-05-19 13:44:14,280 [DEBUG] api_test - POST http://101.37.215.97:8000/login
+2026-05-19 13:44:14,624 [DEBUG] api_test -   <- 401 {"detail":"用户名或密码错误"}
+2026-05-19 13:44:14,629 [DEBUG] api_test - POST http://101.37.215.97:8000/login
+2026-05-19 13:44:14,680 [DEBUG] api_test -   <- 401 {"detail":"用户名或密码错误"}
+2026-05-19 13:44:14,689 [DEBUG] api_test - POST http://101.37.215.97:8000/register
+2026-05-19 13:44:14,736 [DEBUG] api_test -   <- 400 {"detail":"用户名已存在"}
+2026-05-19 13:44:14,736 [DEBUG] api_test - POST http://101.37.215.97:8000/login
+2026-05-19 13:44:15,086 [DEBUG] api_test -   <- 303 
+2026-05-19 13:44:15,086 [INFO] api_test - 用户 autotest_user 登录成功
+2026-05-19 13:44:15,088 [DEBUG] api_test - POST http://101.37.215.97:8000/logout
+2026-05-19 13:44:15,144 [DEBUG] api_test -   <- 303 
+2026-05-19 13:44:15,151 [DEBUG] api_test - POST http://101.37.215.97:8000/logout
+2026-05-19 13:44:15,210 [DEBUG] api_test -   <- 303 
+2026-05-19 13:44:17,225 [DEBUG] api_test - POST http://101.37.215.97:8000/logout
+2026-05-19 13:44:17,288 [DEBUG] api_test -   <- 303 
+2026-05-19 13:44:17,301 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:17,368 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:19,386 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:19,451 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:19,465 [DEBUG] api_test - GET http://101.37.215.97:8000/api/history
+2026-05-19 13:44:19,620 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:21,633 [DEBUG] api_test - GET http://101.37.215.97:8000/api/history
+2026-05-19 13:44:21,731 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:21,743 [DEBUG] api_test - GET http://101.37.215.97:8000/api/history
+2026-05-19 13:44:21,794 [DEBUG] api_test -   <- 422 {"detail":[{"type":"missing","loc":["query","scenario"],"msg":"Field required","input":null}]}
+2026-05-19 13:44:21,799 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:21,867 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:23,891 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:23,945 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:23,962 [DEBUG] api_test - GET http://101.37.215.97:8000/api/conversation/00000000-0000-0000-0000-000000000000
+2026-05-19 13:44:24,024 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:26,041 [DEBUG] api_test - GET http://101.37.215.97:8000/api/conversation/00000000-0000-0000-0000-000000000000
+2026-05-19 13:44:26,084 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:26,095 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:26,157 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:28,177 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:28,225 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:28,244 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/00000000-0000-0000-0000-000000000000/rename
+2026-05-19 13:44:28,426 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:30,442 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/00000000-0000-0000-0000-000000000000/rename
+2026-05-19 13:44:30,484 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:30,496 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:30,538 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:32,554 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:32,652 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:32,666 [DEBUG] api_test - DELETE http://101.37.215.97:8000/api/conversation/00000000-0000-0000-0000-000000000000
+2026-05-19 13:44:32,736 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:34,758 [DEBUG] api_test - DELETE http://101.37.215.97:8000/api/conversation/00000000-0000-0000-0000-000000000000
+2026-05-19 13:44:34,818 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:34,828 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:34,899 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:36,918 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:36,964 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:36,980 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:37,041 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:39,060 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:39,128 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:39,146 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:39,188 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:41,208 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:41,274 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:41,291 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:41,365 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:43,384 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:43,552 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:43,570 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:43,619 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:45,637 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:45,702 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:45,718 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:45,827 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:47,848 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:48,502 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:48,519 [DEBUG] api_test - SSE POST http://101.37.215.97:8000/api/chat
+2026-05-19 13:44:49,059 [ERROR] api_test - SSE 请求失败: 401 {"error":"未登录"}
+2026-05-19 13:44:49,066 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:49,536 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:51,553 [DEBUG] api_test - POST http://101.37.215.97:8000/api/conversation/new
+2026-05-19 13:44:51,767 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:51,786 [DEBUG] api_test - GET http://101.37.215.97:8000/api/export/testcases
+2026-05-19 13:44:51,981 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:53,996 [DEBUG] api_test - GET http://101.37.215.97:8000/api/export/testcases
+2026-05-19 13:44:54,066 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:54,079 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:44:54,147 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:56,160 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:44:56,286 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:56,300 [DEBUG] api_test - GET http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:44:56,364 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:58,378 [DEBUG] api_test - GET http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:44:58,445 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:44:58,456 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:44:58,533 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:00,551 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:00,623 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:00,640 [DEBUG] api_test - GET http://101.37.215.97:8000/api/knowledge-bases/00000000-0000-0000-0000-000000000000
+2026-05-19 13:45:00,735 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:02,749 [DEBUG] api_test - GET http://101.37.215.97:8000/api/knowledge-bases/00000000-0000-0000-0000-000000000000
+2026-05-19 13:45:02,964 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:02,975 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:03,042 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:05,060 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:05,102 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:05,118 [DEBUG] api_test - PUT http://101.37.215.97:8000/api/knowledge-bases/00000000-0000-0000-0000-000000000000
+2026-05-19 13:45:05,177 [DEBUG] api_test -   <- 422 {"detail":[{"type":"missing","loc":["body","description"],"msg":"Field required","input":{"name":"不会生效"}}]}
+2026-05-19 13:45:07,193 [DEBUG] api_test - PUT http://101.37.215.97:8000/api/knowledge-bases/00000000-0000-0000-0000-000000000000
+2026-05-19 13:45:07,239 [DEBUG] api_test -   <- 422 {"detail":[{"type":"missing","loc":["body","description"],"msg":"Field required","input":{"name":"不会生效"}}]}
+2026-05-19 13:45:07,251 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:07,326 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:09,354 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:09,417 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:09,428 [DEBUG] api_test - DELETE http://101.37.215.97:8000/api/knowledge-bases/00000000-0000-0000-0000-000000000000
+2026-05-19 13:45:09,484 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:11,499 [DEBUG] api_test - DELETE http://101.37.215.97:8000/api/knowledge-bases/00000000-0000-0000-0000-000000000000
+2026-05-19 13:45:11,556 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:11,567 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:11,636 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:13,656 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:13,720 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:13,737 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:13,780 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:15,799 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:15,862 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:15,881 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:15,922 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:17,942 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:17,988 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:18,006 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:18,069 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:20,091 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:20,280 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:20,297 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:20,444 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:22,464 [DEBUG] api_test - POST http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:22,544 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:22,561 [DEBUG] api_test - GET http://101.37.215.97:8000/api/files/00000000-0000-0000-0000-000000000000/preview
+2026-05-19 13:45:22,620 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:24,634 [DEBUG] api_test - GET http://101.37.215.97:8000/api/files/00000000-0000-0000-0000-000000000000/preview
+2026-05-19 13:45:24,699 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:24,710 [DEBUG] api_test - GET http://101.37.215.97:8000/api/knowledge-bases/
+2026-05-19 13:45:24,764 [DEBUG] api_test -   <- 401 {"error":"未登录"}
+2026-05-19 13:45:24,772 [DEBUG] api_test - GET http://101.37.215.97:8000/
+2026-05-19 13:45:24,822 [DEBUG] api_test -   <- 200 <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能测试平台</title>
+    <link rel="stylesheet" hr
+2026-05-19 13:45:24,827 [DEBUG] api_test - GET http://101.37.215.97:8000/login
+2026-05-19 13:45:24,883 [DEBUG] api_test -   <- 200 <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能测试平台</title>
+    <link rel="stylesheet" hr
+2026-05-19 13:45:24,888 [DEBUG] api_test - GET http://101.37.215.97:8000/register
+2026-05-19 13:45:24,966 [DEBUG] api_test -   <- 200 <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI智能测试平台</title>
+    <link rel="stylesheet" 
+2026-05-19 13:45:24,973 [DEBUG] api_test - GET http://101.37.215.97:8000/chat
+2026-05-19 13:45:25,115 [DEBUG] api_test -   <- 200 <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能测试平台</title>
+    <link rel="stylesheet" hr
+2026-05-19 13:45:27,126 [DEBUG] api_test - GET http://101.37.215.97:8000/chat
+2026-05-19 13:45:27,195 [DEBUG] api_test -   <- 200 <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能测试平台</title>
+    <link rel="stylesheet" hr
+2026-05-19 13:45:27,205 [DEBUG] api_test - GET http://101.37.215.97:8000/chat
+2026-05-19 13:45:27,318 [DEBUG] api_test -   <- 200 <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能测试平台</title>
+    <link rel="stylesheet" hr
+2026-05-19 13:45:27,324 [DEBUG] api_test - GET http://101.37.215.97:8000/knowledge
+2026-05-19 13:45:27,371 [DEBUG] api_test -   <- 303 
+2026-05-19 13:45:27,376 [DEBUG] api_test - GET http://101.37.215.97:8000/knowledge
+2026-05-19 13:45:27,499 [DEBUG] api_test -   <- 200 <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能测试平台</title>
+    <link rel="stylesheet" hr
+2026-05-19 13:45:27,504 [DEBUG] api_test - GET http://101.37.215.97:8000/knowledge-detail
+2026-05-19 13:45:27,618 [DEBUG] api_test -   <- 200 <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能测试平台</title>
+    <link rel="stylesheet" hr

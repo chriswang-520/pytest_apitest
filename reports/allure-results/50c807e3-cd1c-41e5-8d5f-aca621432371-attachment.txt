@@ -1,0 +1,4 @@
+[36m13:44:56.300 [D] api_test _request:38[0m  GET http://101.37.215.97:8000/api/knowledge-bases/[0m
+[36m13:44:56.364 [D] api_test _request:47[0m    <- 401 {"error":"未登录"}[0m
+[36m13:44:58.378 [D] api_test _request:38[0m  GET http://101.37.215.97:8000/api/knowledge-bases/[0m
+[36m13:44:58.445 [D] api_test _request:47[0m    <- 401 {"error":"未登录"}[0m
