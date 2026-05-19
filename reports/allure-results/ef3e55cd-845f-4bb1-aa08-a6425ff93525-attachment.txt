@@ -1,0 +1,2 @@
+DEBUG    api_test:client.py:38 GET http://101.37.215.97:8000/api/conversation/00000000-0000-0000-0000-000000000000
+DEBUG    api_test:client.py:47   <- 404 {"error":"对话不存在"}

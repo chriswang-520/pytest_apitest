@@ -1,4 +1,0 @@
-[36m13:44:13.859 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/register[0m
-[36m13:44:13.930 [D] api_test _request:47[0m    <- 400 {"detail":"用户名已存在"}[0m
-[36m13:44:13.930 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/login[0m
-[36m13:44:14.275 [D] api_test _request:47[0m    <- 303 [0m

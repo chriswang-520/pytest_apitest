@@ -1,0 +1,2 @@
+[36m14:52:49.700 [D] api_test _request:38[0m  DELETE http://101.37.215.97:8000/api/knowledge-bases/00000000-0000-0000-0000-000000000000[0m
+[36m14:52:49.744 [D] api_test _request:47[0m    <- 404 {"detail":"知识库不存在"}[0m

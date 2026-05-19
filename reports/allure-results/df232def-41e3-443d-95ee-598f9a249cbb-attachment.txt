@@ -1,2 +1,0 @@
-[35mDEBUG   [0m api_test:client.py:38 PUT http://101.37.215.97:8000/api/knowledge-bases/00000000-0000-0000-0000-000000000000
-[35mDEBUG   [0m api_test:client.py:47   <- 422 {"detail":[{"type":"missing","loc":["body","description"],"msg":"Field required","input":{"name":"不会生效"}}]}

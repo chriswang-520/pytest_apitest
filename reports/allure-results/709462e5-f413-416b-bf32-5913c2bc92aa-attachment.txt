@@ -1,0 +1,2 @@
+DEBUG    api_test:client.py:38 GET http://101.37.215.97:8000/api/knowledge-bases/
+DEBUG    api_test:client.py:47   <- 401 {"error":"未登录"}

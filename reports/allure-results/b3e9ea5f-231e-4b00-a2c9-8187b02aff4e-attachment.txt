@@ -1,0 +1,2 @@
+[36m14:52:21.625 [D] api_test post_sse:70[0m  SSE POST http://101.37.215.97:8000/api/chat[0m
+[31m14:52:21.682 [E] api_test post_sse:81[0m  SSE 请求失败: 400 {"error":"缺少会话ID"}[0m

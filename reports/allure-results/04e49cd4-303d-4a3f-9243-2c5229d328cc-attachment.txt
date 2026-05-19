@@ -1,0 +1,4 @@
+[36m14:50:35.520 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/api/conversation/new[0m
+[36m14:50:35.578 [D] api_test _request:47[0m    <- 200 {"conversation_id":"915319fe-a8b7-4767-ba9a-0b7be4a4e70e","title":"新对话"}[0m
+[36m14:50:35.579 [D] api_test _request:38[0m  GET http://101.37.215.97:8000/api/conversation/915319fe-a8b7-4767-ba9a-0b7be4a4e70e[0m
+[36m14:50:35.633 [D] api_test _request:47[0m    <- 404 {"error":"对话不存在"}[0m

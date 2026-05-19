@@ -1,8 +1,0 @@
-[36m13:45:24.827 [D] api_test _request:38[0m  GET http://101.37.215.97:8000/login[0m
-[36m13:45:24.883 [D] api_test _request:47[0m    <- 200 <!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>智能测试平台</title>
-    <link rel="stylesheet" hr[0m

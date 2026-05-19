@@ -1,0 +1,4 @@
+[36m14:51:04.007 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/api/conversation/new[0m
+[36m14:51:04.331 [D] api_test _request:47[0m    <- 200 {"conversation_id":"d9e970a3-06b6-4619-80fb-62e26997e43b","title":"新对话"}[0m
+[36m14:51:04.332 [D] api_test post_sse:70[0m  SSE POST http://101.37.215.97:8000/api/chat[0m
+[31m14:51:04.526 [E] api_test post_sse:81[0m  SSE 请求失败: 400 {"error":"消息不能为空"}[0m

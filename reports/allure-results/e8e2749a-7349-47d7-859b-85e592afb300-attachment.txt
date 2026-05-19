@@ -1,0 +1,2 @@
+DEBUG    api_test:client.py:38 GET http://101.37.215.97:8000/api/export/testcases
+DEBUG    api_test:client.py:47   <- 404 {"error":"未找到测试用例"}

@@ -1,0 +1,2 @@
+DEBUG    api_test:client.py:70 SSE POST http://101.37.215.97:8000/api/chat
+ERROR    api_test:client.py:81 SSE 请求失败: 400 {"error":"缺少会话ID"}

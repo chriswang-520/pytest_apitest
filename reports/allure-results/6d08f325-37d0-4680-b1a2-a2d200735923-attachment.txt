@@ -1,0 +1,4 @@
+DEBUG    api_test:client.py:38 POST http://101.37.215.97:8000/api/conversation/new
+DEBUG    api_test:client.py:47   <- 200 {"conversation_id":"9d376a48-71ea-4258-aeb8-8f66c6e19a90","title":"新对话"}
+DEBUG    api_test:client.py:38 DELETE http://101.37.215.97:8000/api/conversation/9d376a48-71ea-4258-aeb8-8f66c6e19a90
+DEBUG    api_test:client.py:47   <- 200 {"message":"对话删除成功"}

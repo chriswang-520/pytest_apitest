@@ -1,0 +1,4 @@
+[36m14:50:35.922 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/api/conversation/new[0m
+[36m14:50:35.994 [D] api_test _request:47[0m    <- 200 {"conversation_id":"9d376a48-71ea-4258-aeb8-8f66c6e19a90","title":"新对话"}[0m
+[36m14:50:35.994 [D] api_test _request:38[0m  DELETE http://101.37.215.97:8000/api/conversation/9d376a48-71ea-4258-aeb8-8f66c6e19a90[0m
+[36m14:50:36.052 [D] api_test _request:47[0m    <- 200 {"message":"对话删除成功"}[0m

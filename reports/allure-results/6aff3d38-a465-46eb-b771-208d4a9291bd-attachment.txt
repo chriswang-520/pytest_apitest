@@ -1,0 +1,4 @@
+[36m14:50:35.702 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/api/conversation/new[0m
+[36m14:50:35.773 [D] api_test _request:47[0m    <- 200 {"conversation_id":"6776ad22-caad-466a-9a9d-b443780514e4","title":"新对话"}[0m
+[36m14:50:35.774 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/api/conversation/6776ad22-caad-466a-9a9d-b443780514e4/rename[0m
+[36m14:50:35.844 [D] api_test _request:47[0m    <- 200 {"success":true,"message":"对话重命名成功","conversation":{"user_id":3,"id":"6776ad22-caad-466a-9a9d-b443780514e4","created_at":"2026-05-19T06:50:46","scenario":"requeirement_analysis","title":"新标题-自动化测试","u[0m

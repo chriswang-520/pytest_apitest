@@ -1,0 +1,3 @@
+DEBUG    api_test:client.py:38 POST http://101.37.215.97:8000/api/conversation/new
+DEBUG    api_test:client.py:47   <- 200 {"conversation_id":"10dd54da-4eca-4f85-83b7-3a7aa2f8c406","title":"新对话"}
+DEBUG    api_test:client.py:70 SSE POST http://101.37.215.97:8000/api/chat

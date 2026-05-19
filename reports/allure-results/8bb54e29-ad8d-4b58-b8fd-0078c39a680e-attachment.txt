@@ -1,0 +1,4 @@
+[36m14:52:49.525 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/api/knowledge-bases/[0m
+[36m14:52:49.629 [D] api_test _request:47[0m    <- 200 {"id":"d8358039-8135-4cf9-952c-bc039406481c","name":"待删除_e0888d","description":"","collection_name":"kb_1b139dff98734d90","file_count":0,"created_at":"2026-05-19T06:53:00","updated_at":"2026-05-19T06:[0m
+[36m14:52:49.630 [D] api_test _request:38[0m  DELETE http://101.37.215.97:8000/api/knowledge-bases/d8358039-8135-4cf9-952c-bc039406481c[0m
+[36m14:52:49.695 [D] api_test _request:47[0m    <- 200 {"success":true,"message":"知识库删除成功"}[0m

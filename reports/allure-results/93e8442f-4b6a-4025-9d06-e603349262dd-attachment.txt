@@ -1,0 +1,8 @@
+[36m14:52:51.411 [D] api_test _request:38[0m  GET http://101.37.215.97:8000/knowledge[0m
+[36m14:52:51.466 [D] api_test _request:47[0m    <- 200 <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI智能测试平台</title>
+    <link rel="stylesheet" [0m

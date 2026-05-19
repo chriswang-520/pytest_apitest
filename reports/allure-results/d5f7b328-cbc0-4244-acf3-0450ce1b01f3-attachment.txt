@@ -1,0 +1,2 @@
+DEBUG    api_test:client.py:38 GET http://101.37.215.97:8000/api/files/00000000-0000-0000-0000-000000000000/preview
+DEBUG    api_test:client.py:47   <- 404 {"detail":"文件不存在"}

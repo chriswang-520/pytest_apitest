@@ -1,0 +1,2 @@
+[36m14:50:35.426 [D] api_test _request:38[0m  GET http://101.37.215.97:8000/api/history[0m
+[36m14:50:35.468 [D] api_test _request:47[0m    <- 200 {"groups":[{"time_group":"今日","conversations":[{"id":"66d81f3d-e11c-4977-8253-f2059ccde31c","title":"新对话","updated_at":"2026-05-19T06:50:46"},{"id":"950ba4ff-dd44-4ad3-89a2-949a326cfbd8","title":"登录功能[0m

@@ -1,0 +1,6 @@
+DEBUG    api_test:client.py:38 POST http://101.37.215.97:8000/api/knowledge-bases/
+DEBUG    api_test:client.py:47   <- 200 {"id":"933961e9-8ea1-417f-9a46-13f7fbe3736e","name":"autotest_kb_b621935b","description":"","collection_name":"kb_496b2d68ae6f4e47","file_count":0,"created_at":"2026-05-19T06:53:01","updated_at":"2026
+DEBUG    api_test:client.py:38 POST http://101.37.215.97:8000/api/knowledge-bases/933961e9-8ea1-417f-9a46-13f7fbe3736e/upload
+DEBUG    api_test:client.py:47   <- 400 {"detail":"仅支持上传 PDF 文件"}
+DEBUG    api_test:client.py:38 DELETE http://101.37.215.97:8000/api/knowledge-bases/933961e9-8ea1-417f-9a46-13f7fbe3736e
+DEBUG    api_test:client.py:47   <- 200 {"success":true,"message":"知识库删除成功"}

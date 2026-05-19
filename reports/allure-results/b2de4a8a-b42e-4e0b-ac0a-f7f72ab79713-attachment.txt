@@ -1,0 +1,4 @@
+DEBUG    api_test:client.py:38 POST http://101.37.215.97:8000/api/conversation/new
+DEBUG    api_test:client.py:47   <- 200 {"conversation_id":"d9e970a3-06b6-4619-80fb-62e26997e43b","title":"新对话"}
+DEBUG    api_test:client.py:70 SSE POST http://101.37.215.97:8000/api/chat
+ERROR    api_test:client.py:81 SSE 请求失败: 400 {"error":"消息不能为空"}

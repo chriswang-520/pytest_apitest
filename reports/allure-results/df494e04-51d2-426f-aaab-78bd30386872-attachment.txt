@@ -1,0 +1,7 @@
+DEBUG    api_test:client.py:38 POST http://101.37.215.97:8000/register
+DEBUG    api_test:client.py:47   <- 400 {"detail":"用户名已存在"}
+DEBUG    api_test:client.py:38 POST http://101.37.215.97:8000/login
+DEBUG    api_test:client.py:47   <- 303 
+INFO     api_test:auth.py:22 用户 autotest_user 登录成功
+DEBUG    api_test:client.py:38 POST http://101.37.215.97:8000/api/conversation/new
+DEBUG    api_test:client.py:47   <- 200 {"conversation_id":"66d81f3d-e11c-4977-8253-f2059ccde31c","title":"新对话"}

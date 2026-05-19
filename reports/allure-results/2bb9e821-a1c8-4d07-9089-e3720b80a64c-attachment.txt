@@ -1,0 +1,2 @@
+[36m14:52:48.762 [D] api_test _request:38[0m  GET http://101.37.215.97:8000/api/knowledge-bases/[0m
+[36m14:52:48.844 [D] api_test _request:47[0m    <- 200 [{"id":"def82e4f-825e-4bc0-9088-788afe385fe2","name":"自动化测试知识库_f52c01","description":"接口自动化测试创建","collection_name":"kb_67765e1c9e0d44e1","file_count":0,"created_at":"2026-05-19T06:45:57","updated_at":[0m

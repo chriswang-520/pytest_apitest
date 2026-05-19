@@ -1,0 +1,4 @@
+DEBUG    api_test:client.py:38 POST http://101.37.215.97:8000/api/knowledge-bases/
+DEBUG    api_test:client.py:47   <- 200 {"id":"ddc7d7ec-ba90-4ae1-8dd5-dee26cf7ef9c","name":"autotest_kb_442ed511","description":"","collection_name":"kb_ead51965c9974cb2","file_count":0,"created_at":"2026-05-19T06:53:00","updated_at":"2026
+DEBUG    api_test:client.py:38 DELETE http://101.37.215.97:8000/api/knowledge-bases/ddc7d7ec-ba90-4ae1-8dd5-dee26cf7ef9c
+DEBUG    api_test:client.py:47   <- 200 {"success":true,"message":"知识库删除成功"}

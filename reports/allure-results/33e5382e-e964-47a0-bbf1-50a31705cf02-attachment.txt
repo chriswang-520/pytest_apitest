@@ -1,0 +1,3 @@
+[36m14:50:36.129 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/api/conversation/new[0m
+[36m14:50:36.212 [D] api_test _request:47[0m    <- 200 {"conversation_id":"10dd54da-4eca-4f85-83b7-3a7aa2f8c406","title":"新对话"}[0m
+[36m14:50:36.214 [D] api_test post_sse:70[0m  SSE POST http://101.37.215.97:8000/api/chat[0m

@@ -1,0 +1,4 @@
+DEBUG    api_test:client.py:38 POST http://101.37.215.97:8000/api/conversation/new
+DEBUG    api_test:client.py:47   <- 200 {"conversation_id":"915319fe-a8b7-4767-ba9a-0b7be4a4e70e","title":"新对话"}
+DEBUG    api_test:client.py:38 GET http://101.37.215.97:8000/api/conversation/915319fe-a8b7-4767-ba9a-0b7be4a4e70e
+DEBUG    api_test:client.py:47   <- 404 {"error":"对话不存在"}

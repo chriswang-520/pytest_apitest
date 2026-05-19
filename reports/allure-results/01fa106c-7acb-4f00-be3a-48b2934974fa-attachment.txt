@@ -1,0 +1,4 @@
+DEBUG    api_test:client.py:38 POST http://101.37.215.97:8000/register
+DEBUG    api_test:client.py:47   <- 400 {"detail":"用户名已存在"}
+DEBUG    api_test:client.py:38 POST http://101.37.215.97:8000/login
+DEBUG    api_test:client.py:47   <- 303

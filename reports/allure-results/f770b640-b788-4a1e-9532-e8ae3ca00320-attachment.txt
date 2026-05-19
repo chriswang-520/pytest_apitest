@@ -1,0 +1,8 @@
+DEBUG    api_test:client.py:38 GET http://101.37.215.97:8000/chat
+DEBUG    api_test:client.py:47   <- 200 <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI智能测试平台</title>
+    <link rel="stylesheet"

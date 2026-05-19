@@ -1,0 +1,7 @@
+[36m14:50:34.966 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/register[0m
+[36m14:50:35.011 [D] api_test _request:47[0m    <- 400 {"detail":"用户名已存在"}[0m
+[36m14:50:35.012 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/login[0m
+[36m14:50:35.349 [D] api_test _request:47[0m    <- 303 [0m
+[32m14:50:35.349 [I] api_test login:22[0m  用户 autotest_user 登录成功[0m
+[36m14:50:35.350 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/api/conversation/new[0m
+[36m14:50:35.420 [D] api_test _request:47[0m    <- 200 {"conversation_id":"66d81f3d-e11c-4977-8253-f2059ccde31c","title":"新对话"}[0m

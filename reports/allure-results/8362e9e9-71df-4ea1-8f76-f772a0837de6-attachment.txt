@@ -1,2 +1,0 @@
-[36m13:45:27.324 [D] api_test _request:38[0m  GET http://101.37.215.97:8000/knowledge[0m
-[36m13:45:27.371 [D] api_test _request:47[0m    <- 303 [0m

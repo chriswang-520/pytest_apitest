@@ -1,2 +1,0 @@
-[36m13:44:48.519 [D] api_test post_sse:70[0m  SSE POST http://101.37.215.97:8000/api/chat[0m
-[31m13:44:49.059 [E] api_test post_sse:81[0m  SSE 请求失败: 401 {"error":"未登录"}[0m

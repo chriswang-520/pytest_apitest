@@ -1,0 +1,6 @@
+DEBUG    api_test:client.py:38 POST http://101.37.215.97:8000/api/knowledge-bases/
+DEBUG    api_test:client.py:47   <- 200 {"id":"1fc285da-e2ad-437e-bac8-9991ef2b3e00","name":"autotest_kb_f7eb83b3","description":"","collection_name":"kb_840a70301fb64f77","file_count":0,"created_at":"2026-05-19T06:53:01","updated_at":"2026
+DEBUG    api_test:client.py:38 GET http://101.37.215.97:8000/api/knowledge-bases/1fc285da-e2ad-437e-bac8-9991ef2b3e00/collection-info
+DEBUG    api_test:client.py:47   <- 200 {"name":"kb_840a70301fb64f77","count":0,"metadata":null}
+DEBUG    api_test:client.py:38 DELETE http://101.37.215.97:8000/api/knowledge-bases/1fc285da-e2ad-437e-bac8-9991ef2b3e00
+DEBUG    api_test:client.py:47   <- 200 {"success":true,"message":"知识库删除成功"}

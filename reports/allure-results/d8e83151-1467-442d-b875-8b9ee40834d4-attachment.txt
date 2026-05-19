@@ -1,0 +1,6 @@
+[36m14:52:48.849 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/api/knowledge-bases/[0m
+[36m14:52:48.905 [D] api_test _request:47[0m    <- 200 {"id":"8fb819ce-dab2-4b70-8fdf-1e273b03f886","name":"autotest_kb_bca37c7a","description":"","collection_name":"kb_39df5516218d476c","file_count":0,"created_at":"2026-05-19T06:52:59","updated_at":"2026[0m
+[36m14:52:48.906 [D] api_test _request:38[0m  GET http://101.37.215.97:8000/api/knowledge-bases/8fb819ce-dab2-4b70-8fdf-1e273b03f886[0m
+[36m14:52:49.017 [D] api_test _request:47[0m    <- 200 {"id":"8fb819ce-dab2-4b70-8fdf-1e273b03f886","name":"autotest_kb_bca37c7a","description":"","collection_name":"kb_39df5516218d476c","file_count":0,"created_at":"2026-05-19T06:52:59","updated_at":"2026[0m
+[36m14:52:49.019 [D] api_test _request:38[0m  DELETE http://101.37.215.97:8000/api/knowledge-bases/8fb819ce-dab2-4b70-8fdf-1e273b03f886[0m
+[36m14:52:49.094 [D] api_test _request:47[0m    <- 200 {"success":true,"message":"知识库删除成功"}[0m

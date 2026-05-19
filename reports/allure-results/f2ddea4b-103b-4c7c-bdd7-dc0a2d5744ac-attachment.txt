@@ -1,0 +1,2 @@
+[36m14:50:35.473 [D] api_test _request:38[0m  GET http://101.37.215.97:8000/api/history[0m
+[36m14:50:35.514 [D] api_test _request:47[0m    <- 422 {"detail":[{"type":"missing","loc":["query","scenario"],"msg":"Field required","input":null}]}[0m

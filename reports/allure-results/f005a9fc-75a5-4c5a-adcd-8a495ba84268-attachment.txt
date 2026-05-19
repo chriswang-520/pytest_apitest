@@ -1,0 +1,2 @@
+DEBUG    api_test:client.py:38 GET http://101.37.215.97:8000/api/history
+DEBUG    api_test:client.py:47   <- 422 {"detail":[{"type":"missing","loc":["query","scenario"],"msg":"Field required","input":null}]}

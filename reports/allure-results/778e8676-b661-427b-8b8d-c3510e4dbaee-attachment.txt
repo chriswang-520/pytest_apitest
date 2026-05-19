@@ -1,0 +1,5 @@
+[36m14:52:21.687 [D] api_test _request:38[0m  POST http://101.37.215.97:8000/api/conversation/new[0m
+[36m14:52:21.735 [D] api_test _request:47[0m    <- 200 {"conversation_id":"a9db1a77-c512-49f2-bdfb-2a38a468767b","title":"新对话"}[0m
+[36m14:52:21.736 [D] api_test post_sse:70[0m  SSE POST http://101.37.215.97:8000/api/chat[0m
+[36m14:52:48.483 [D] api_test _request:38[0m  GET http://101.37.215.97:8000/api/export/testcases[0m
+[36m14:52:48.546 [D] api_test _request:47[0m    <- 200 TC-LOGIN-001,**æ­£å¸¸ç»å½-ææç¨æ·ååå¯ç **,1. å·²æ³¨åä¸ä¸ªææè´¦å· (ä¾å¦: `testuser` / `Password123!`)ã<br>2. åºç¨å¤äºæªç»å½ç¶æï¼æ¾ç¤ºç»å½é¡µé¢ã,1. å¨âç¨æ·[0m
